@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#3157d5" />
+    <title>英语跟读练习</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">DAILY SHADOWING</p>
+          <h1>英语跟读练习</h1>
+        </div>
+        <button id="clearButton" class="text-button" type="button">清空</button>
+      </header>
+
+      <section class="card setup-card">
+        <label for="lessonText">输入英文材料</label>
+        <textarea id="lessonText" rows="6" placeholder="Paste or type English here...&#10;例如：Life is a journey, not a destination."></textarea>
+        <div class="setup-actions">
+          <button id="loadButton" class="primary-button" type="button">开始练习</button>
+        </div>
+      </section>
+
+      <section id="practiceSection" class="practice-card" hidden>
+        <div class="progress-row">
+          <span id="progressText">0 / 0</span>
+          <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+        </div>
+
+        <article class="sentence-card">
+          <p id="sentenceText" class="sentence"></p>
+          <div class="sentence-actions">
+            <button id="playButton" class="round-button" type="button" aria-label="播放示范">▶</button>
+            <button id="recordButton" class="record-button" type="button" aria-label="开始录音"><span></span></button>
+            <button id="myAudioButton" class="round-button" type="button" aria-label="播放录音" disabled>↩</button>
+          </div>
+          <p id="statusText" class="status" aria-live="polite">准备练习</p>
+          <audio id="myAudio" hidden></audio>
+        </article>
+
+        <div class="navigation">
+          <button id="previousButton" class="secondary-button" type="button">上一句</button>
+          <button id="nextButton" class="secondary-button" type="button">下一句</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

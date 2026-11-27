@@ -1,0 +1,8 @@
+{
+  "name": "英语跟读练习",
+  "short_name": "英语跟读",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#edf2ff",
+  "theme_color": "#3157d5"
+}
